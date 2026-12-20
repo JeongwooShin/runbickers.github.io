@@ -25,6 +25,9 @@ jobs:
           mkdir -p dist
           # HTML 파일들과 supabase 폴더를 dist로 복사
           cp *.html *.txt *.md dist/ 2>/dev/null || true
+          mkdir -p dist/keyring/privacy
+          cp keyring/index.html dist/keyring/
+          cp keyring/privacy/index.html dist/keyring/privacy/
           cp -R supabase dist/ 2>/dev/null || true
           echo "Static files prepared for deployment"
       
